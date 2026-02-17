@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# env
+.env
+.env.local
+
+# uploads
+uploads/
+
+# logs
+npm-debug.log
